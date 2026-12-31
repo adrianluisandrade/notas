@@ -7,7 +7,7 @@ Nome único na internet, pago normalmente por ano e disponível em diferentes TL
 Espaço para armazenar os arquivos de um site, pago normalmente por mês e limitado pelos recursos contratados.
 
 ## Exemplo
-> www.github.com/gustavo/guanabara
+> www.github.com/gustavoguanabara
 
 <ol>
     <li>www -> sub-dominio</li>
