@@ -23,5 +23,5 @@ Espaço para armazenar os arquivos de um site, pago normalmente por mês e limit
     <li>gustavoguanabara -> sub-dominio</li>
     <li>github.io -> dominio </li>
     <li>.io -> TLD </li>
-    <li>www.github.com/gustavoguanabara -> URL</li>
+    <li>gustavoguanabara.github.io -> URL</li>
 </ol>
