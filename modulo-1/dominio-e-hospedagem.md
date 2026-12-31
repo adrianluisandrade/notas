@@ -9,6 +9,6 @@ Espaço para armazenar os arquivos de um site, pago normalmente por mês e limit
 ## Exemplo
 > www.github.com/gustavo/guanabara
 
-<ul>
+<ol>
     <li>'www' -> sub-dominio</li>
-</ul>
+</ol>
