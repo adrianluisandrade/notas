@@ -1,3 +1,3 @@
-Domínio e Hospedagem.
-Domínio -> Único, pago anualmente, vários TLDS.
-Hospedagem -> Espaços para armazenar vários arquivos, pago mensalmente, memória, recursos.
+<h1>Domínio e Hospedagem.</h1>
+<p>Domínio -> Único, pago anualmente, vários TLDS.</p>
+<p>Hospedagem -> Espaços para armazenar vários arquivos, pago mensalmente, memória, recursos.</p>
