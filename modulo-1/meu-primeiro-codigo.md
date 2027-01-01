@@ -13,14 +13,16 @@ Todo código base existe no HTML5
 Para criar automaticamente o código base apenas digite um "!" e esperar 1 ou 2 segundos e depois só apertar enter.
 <br>
 Código base:
+```html
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width-device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
 <body>
 
 </body>
 </html>
+```
